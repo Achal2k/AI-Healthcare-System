@@ -58,5 +58,5 @@ pillow
 feedparser>=6.0.10
 
 # --- Data Pipeline (Orchestration) ---
-apache-airflow>=2.8.0
+apache-airflow>=3.2.1
 pyspark>=3.5.0
