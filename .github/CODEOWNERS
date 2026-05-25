@@ -1,0 +1,23 @@
+# CODEOWNERS — Auto-assign reviewers on PRs
+# Docs: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Default: everything
+* @Achal2k
+
+# Backend — API, AI, ML
+/backend/ @Achal2k
+
+# Frontend — Next.js UI
+/frontend/ @Achal2k
+# Infrastructure — CI/CD, Docker, Terraform
+/.github/ @Achal2k
+/terraform/ @Achal2k
+/Dockerfile* @Achal2k
+/docker-compose* @Achal2k
+
+# Tests
+/tests/ @Achal2k
+
+# Documentation
+/docs/ @Achal2k
+*.md @Achal2k
